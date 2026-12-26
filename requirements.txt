@@ -1,0 +1,24 @@
+langchain
+langchain-core
+langchain-community
+langchain-groq
+langchain-google-genai
+langgraph
+langsmith
+chromadb
+faiss-cpu
+pinecone
+# typesense
+pymupdf
+tiktoken
+fastembed
+httpx
+feedparser
+# scrapy
+# playwright
+fastapi
+uvicorn[standard]
+streamlit
+pydantic-settings
+python-dotenv
+rank-bm25
