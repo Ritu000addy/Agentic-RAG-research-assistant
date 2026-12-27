@@ -31,7 +31,7 @@ class HybridRetriever:
         pool: int = 20,
         rrf_k: int = 60
     ) -> list[Hit]:
-        dense = self.store.search(query, pool)
+        dense = self.dense.search(query, pool)
         scores = self.bm25.get_scores(_tok(query))
         sparse_top = sorted(range(len(scores)), key=lambda i: scores[i], reverse=True)[:pool]
 

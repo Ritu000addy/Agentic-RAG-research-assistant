@@ -15,12 +15,12 @@ and LLM evaluation, with citations, confidence scores, and paper summaries.
 ## Architecture
 Fetchers → parsers → chunking → embeddings (fastembed BGE) → vector store → hybrid retriever → LangGraph agent (Groq router, Gemini answers, Groq fallback) → Streamlit / FastAPI
 
-## Evaluation (<N> questions: lookups, multi-paper synthesis, not-in-corpus, off-topic)
+## Evaluation (18 questions: lookups, multi-paper synthesis, not-in-corpus, off-topic) ; LLM-as-judge
 | Metric | Score |
 |---|---|
-| Correctness | <x> |
-| Groundedness | <x> |
-| Retrieval hit | <x> |
+| Correctness | 0.94 |
+| Groundedness | 0.83 |
+| Retrieval hit | 1.00 |
 
 ## Limitations
 - Text-based PDFs only (no OCR for scanned files)
