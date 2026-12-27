@@ -22,6 +22,10 @@ Fetchers → parsers → chunking → embeddings (fastembed BGE) → vector stor
 | Groundedness | 0.83 |
 | Retrieval hit | 1.00 |
 
+## Deployment
+Dockerized (Python 3.12, uv). The prebuilt Chroma index and the embedding model are baked into the image;
+API keys are provided as Space secrets. Deployed on Hugging Face Spaces (Docker SDK).
+
 ## Limitations
 - Text-based PDFs only (no OCR for scanned files)
 - LLM answers must be verified against the cited paper
